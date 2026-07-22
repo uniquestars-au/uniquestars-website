@@ -1,10 +1,11 @@
 // src/pages/services/page.tsx
-import { Link } from 'react-router-dom';
+
 import SEO from '../../components/SEO';
 import Navbar from '../../components/feature/Navbar';
 import Footer from '../../components/feature/Footer';
 import CommSupportImage from '@/assets/Comm-support-Service.jpeg';
 import SOSFeedingTherapyImage from '@/assets/SOS Feeding Therapy.png';
+import BehavioralTherapyImage from '@/assets/Behavioral Therapy.png';
 import Breadcrumbs from '../../components/feature/Breadcrumbs';
 
 export default function Services() {
@@ -134,6 +135,21 @@ export default function Services() {
         'Supports sensory regulation and oral-motor skill development',
         'Creates calmer, more positive mealtimes and reduces family stress',
         'Uses playful, structured strategies to safely expand food variety'
+      ]
+    },
+    {
+      icon: 'ri-puzzle-fill',
+      color: '#8B5CF6',
+      gradient: 'from-[#8B5CF6] to-[#A78BFA]',
+      title: 'Behavioral Therapy',
+      description:
+        'Evidence-based, child-centred therapy that helps children develop positive behaviours, emotional regulation, attention, and social skills through engaging, play-based strategies.',
+      image: BehavioralTherapyImage,
+      benefits: [
+        'Build positive behaviours and emotional regulation.',
+        'Improve attention, focus, and self-control.',
+        'Strengthen social and communication skills.',
+        'Support independence with practical daily strategies.'
       ]
     }
   ];
