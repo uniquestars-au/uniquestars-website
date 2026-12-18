@@ -1,4 +1,37 @@
+# Robots configuration for Unique Stars (https://uniquestars.com.au)
+# Welcomes search engines, answer engines, and AI discovery crawlers.
+
 User-agent: *
 Allow: /
 
+# Major Search Engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI Answer & Generative Search Crawlers (AIO / GEO / AXO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap & AI Discovery Index: https://uniquestars.com.au/llms.txt
 Sitemap: https://uniquestars.com.au/sitemap.xml

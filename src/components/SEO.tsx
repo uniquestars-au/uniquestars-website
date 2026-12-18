@@ -19,7 +19,16 @@ type SEOProps = {
     jsonLd?: object | null;
     faviconHref?: string;
     themeColor?: string;
+    robots?: string;
 };
+
+const SITE_ORIGIN = "https://uniquestars.com.au";
+
+function toAbsoluteUrl(url?: string): string | undefined {
+    if (!url) return undefined;
+    if (/^https?:\/\//i.test(url)) return url;
+    return `${SITE_ORIGIN}${url.startsWith("/") ? url : `/${url}`}`;
+}
 
 function setMeta(nameOrProp: string, value: string, useProperty = false) {
     if (!value) return;
@@ -70,6 +79,7 @@ export default function SEO({
     jsonLd,
     faviconHref,
     themeColor,
+    robots = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
 }: SEOProps) {
     useEffect(() => {
         // guard for SSR / non-browser environment
@@ -78,8 +88,11 @@ export default function SEO({
         const prevTitle = document.title;
         document.title = title;
 
+        const resolvedImage = toAbsoluteUrl(openGraph?.image || "/web-app-manifest-512x512.png");
+
         // Standard meta
         setMeta("description", description || "");
+        setMeta("robots", robots);
         if (keywords) setMeta("keywords", keywords);
 
         // canonical
@@ -87,17 +100,18 @@ export default function SEO({
 
         // Open Graph
         setOrCreateMetaProp("og:site_name", "Unique Stars");
+        setOrCreateMetaProp("og:locale", "en_AU");
         setOrCreateMetaProp("og:title", openGraph?.title ?? title);
         setOrCreateMetaProp("og:description", openGraph?.description ?? description ?? "");
-        if (openGraph?.url) setOrCreateMetaProp("og:url", openGraph.url);
+        if (openGraph?.url || canonical) setOrCreateMetaProp("og:url", openGraph?.url ?? canonical ?? "");
         setOrCreateMetaProp("og:type", openGraph?.type ?? "website");
-        if (openGraph?.image) setOrCreateMetaProp("og:image", openGraph.image);
+        if (resolvedImage) setOrCreateMetaProp("og:image", resolvedImage);
 
         // Twitter card
         if (twitterCard) setMeta("twitter:card", "summary_large_image");
         setMeta("twitter:title", openGraph?.title ?? title);
         setMeta("twitter:description", openGraph?.description ?? description ?? "");
-        if (openGraph?.image) setMeta("twitter:image", openGraph.image);
+        if (resolvedImage) setMeta("twitter:image", resolvedImage);
 
         // favicon & apple touch icon
         if (faviconHref) {
@@ -162,6 +176,7 @@ export default function SEO({
         JSON.stringify(jsonLd || {}),
         faviconHref,
         themeColor,
+        robots,
     ]);
 
     return null;

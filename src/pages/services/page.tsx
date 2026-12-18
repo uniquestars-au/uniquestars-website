@@ -6,11 +6,14 @@ import Footer from '../../components/feature/Footer';
 import CommSupportImage from '@/assets/Comm-support-Service.jpeg';
 import SOSFeedingTherapyImage from '@/assets/SOS Feeding Therapy.png';
 import BehavioralTherapyImage from '@/assets/Behavioral Therapy.png';
+import PositiveBehaviourSupportImage from '@/assets/Positive Behaviour Support Practitioner.jpg';
 import Breadcrumbs from '../../components/feature/Breadcrumbs';
 
 export default function Services() {
   const services = [
     {
+      id: 'early-intervention',
+      audience: 'Children aged 1-8 years',
       icon: 'ri-heart-pulse-fill',
       color: '#FF4F87',
       gradient: 'from-[#FF4F87] to-[#FF8A3D]',
@@ -27,6 +30,8 @@ export default function Services() {
       ]
     },
     {
+      id: 'esdm-therapy',
+      audience: 'Toddlers and preschool children (1-4 years)',
       icon: 'ri-star-smile-fill',
       color: '#FFC837',
       gradient: 'from-[#FFC837] to-[#FFDD55]',
@@ -43,6 +48,8 @@ export default function Services() {
       ]
     },
     {
+      id: 'communication-support',
+      audience: 'Children aged 1-8 years',
       icon: 'ri-chat-smile-3-fill',
       color: '#33C8FF',
       gradient: 'from-[#33C8FF] to-[#0480E8]',
@@ -58,6 +65,8 @@ export default function Services() {
       ]
     },
     {
+      id: 'behaviour-support',
+      audience: 'Children aged 1-8 years',
       icon: 'ri-emotion-happy-fill',
       color: '#4AD36D',
       gradient: 'from-[#4AD36D] to-[#33C8FF]',
@@ -74,6 +83,8 @@ export default function Services() {
       ]
     },
     {
+      id: 'play-based-learning',
+      audience: 'Children aged 1-8 years',
       icon: 'ri-gamepad-fill',
       color: '#FF8A3D',
       gradient: 'from-[#FF8A3D] to-[#FFC837]',
@@ -90,6 +101,8 @@ export default function Services() {
       ]
     },
     {
+      id: 'motor-skills-development',
+      audience: 'Children aged 1-8 years',
       icon: 'ri-run-fill',
       color: '#0480E8',
       gradient: 'from-[#0480E8] to-[#33C8FF]',
@@ -106,6 +119,8 @@ export default function Services() {
       ]
     },
     {
+      id: 'parent-coaching',
+      audience: 'Parents and families of young children',
       icon: 'ri-parent-fill',
       color: '#FF4F87',
       gradient: 'from-[#FF4F87] to-[#FFC837]',
@@ -122,6 +137,8 @@ export default function Services() {
       ]
     },
     {
+      id: 'sos-feeding-therapy',
+      audience: 'Children experiencing feeding difficulties and families',
       icon: 'ri-restaurant-fill',
       color: '#4AD36D',
       gradient: 'from-[#4AD36D] to-[#4AD36D]',
@@ -138,6 +155,8 @@ export default function Services() {
       ]
     },
     {
+      id: 'behavioral-therapy',
+      audience: 'Children aged 1-8 years',
       icon: 'ri-puzzle-fill',
       color: '#8B5CF6',
       gradient: 'from-[#8B5CF6] to-[#A78BFA]',
@@ -150,6 +169,25 @@ export default function Services() {
         'Improve attention, focus, and self-control.',
         'Strengthen social and communication skills.',
         'Support independence with practical daily strategies.'
+      ]
+    },
+    {
+      id: 'positive-behaviour-support-practitioner',
+      audience: 'Individuals of any age across all disabilities',
+      icon: 'ri-hand-heart-fill',
+      color: '#0480E8',
+      gradient: 'from-[#0480E8] to-[#4AD36D]',
+      badge: 'For Any Age & All Disabilities',
+      isAllAges: true,
+      title: 'Positive Behaviour Support Practitioner',
+      description:
+        'Person-centred Positive Behaviour Support for individuals of any age and across all disabilities. Our Behaviour Support Practitioner partners with participants, families, carers, and support teams to understand underlying needs, build tailored Behaviour Support Plans, and foster safety, dignity, and lasting independence.',
+      image: PositiveBehaviourSupportImage,
+      benefits: [
+        'Available for children, adolescents, and adults across all disabilities',
+        'Functional Behaviour Assessments (FBA) to understand triggers and root needs',
+        'Individualized, evidence-based Positive Behaviour Support Plans (PBSP)',
+        'Practical coaching and collaboration for families, carers, and support staff'
       ]
     }
   ];
@@ -188,6 +226,8 @@ export default function Services() {
         name: 'Unique Stars',
         url: 'https://uniquestars.com.au',
         logo: 'https://uniquestars.com.au/favicon.ico',
+        telephone: '+61 493 496 261',
+        email: 'admin@uniquestars.com.au',
         sameAs: [
           'https://www.instagram.com/uniquestars_earlyintervention?utm_source=qr&igsh=OTIwZXNuMG53YjZn',
           'https://www.linkedin.com/in/sanaz-montazer-8b3352346?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app',
@@ -216,9 +256,15 @@ export default function Services() {
       // one Service node per service
       ...services.map((s) => ({
         '@type': 'Service',
+        '@id': `https://uniquestars.com.au/services#${s.id}`,
+        url: `https://uniquestars.com.au/services#${s.id}`,
         name: s.title,
         description: s.description,
         serviceType: s.title,
+        audience: {
+          '@type': 'PeopleAudience',
+          audienceType: s.audience
+        },
         provider: { '@id': 'https://uniquestars.com.au/#organization' },
         areaServed: { '@type': 'Place', name: 'Sydney, Australia' }
       }))
@@ -226,11 +272,29 @@ export default function Services() {
   };
 
   // helper to produce a safe mailto href (no raw newlines)
-  function mailtoFor(serviceTitle?: string) {
+  function mailtoFor(serviceTitle?: string, isAllAges = false) {
     const subject = serviceTitle
       ? `Request for Free Consultation – Unique Stars (${serviceTitle})`
       : `Request for Free Consultation – Unique Stars`;
-    const body = `Hi Sanaz,
+    const body = isAllAges
+      ? `Hi Sanaz,
+
+I would like to enquire about ${serviceTitle} services.
+
+Here are my details:
+
+Name / Carer Name:  
+Participant Name:  
+Age:  
+Location:  
+Preferred Contact Method (Phone/Email):  
+Brief Overview / Support Needs:
+
+Please let me know a suitable time for a consultation or if you need any additional information.
+
+Thank you,
+[Your Name]`
+      : `Hi Sanaz,
 
 I would like to book a free consultation for my child.
 
@@ -256,16 +320,16 @@ Thank you,
     <div className="min-h-screen bg-white">
       {/* ----- SEO: page-specific meta ----- */}
       <SEO
-        title="Autism & Feeding Therapy Services Sydney | Unique Stars ESDM"
-        description="Specialized autism therapy, ESDM-informed support, SOS feeding therapy, and parent coaching for toddlers and preschool children in Sydney Inner West."
-        keywords="feeding therapy Sydney, paediatric feeding therapy Sydney, SOS Feeding Sydney, SOS Approach to Feeding Sydney, picky eating support Sydney, fussy eating support Sydney, feeding difficulties children Sydney, autism and feeding difficulties Sydney, sensory feeding therapy autism, food refusal support children Sydney, mealtime support children Sydney, speech delay support Sydney, social communication therapy Sydney"
+        title="Autism, Positive Behaviour Support & Feeding Therapy Sydney | Unique Stars"
+        description="Specialized autism therapy, ESDM-informed support, SOS feeding therapy, parent coaching, and Positive Behaviour Support Practitioner services for all ages and disabilities in Sydney."
+        keywords="feeding therapy Sydney, paediatric feeding therapy Sydney, SOS Feeding Sydney, SOS Approach to Feeding Sydney, picky eating support Sydney, fussy eating support Sydney, feeding difficulties children Sydney, autism and feeding difficulties Sydney, sensory feeding therapy autism, food refusal support children Sydney, mealtime support children Sydney, speech delay support Sydney, social communication therapy Sydney, Positive Behaviour Support Practitioner Sydney, Positive Behaviour Support all ages disabilities, NDIS Behaviour Support Plan Sydney"
         canonical="https://uniquestars.com.au/services"
         openGraph={{
-          title: 'Autism & Feeding Therapy Services Sydney | Unique Stars ESDM',
+          title: 'Autism, Positive Behaviour Support & Feeding Therapy Sydney | Unique Stars',
           description:
-            'Specialized autism therapy, ESDM-informed support, SOS feeding therapy, and parent coaching for toddlers and preschool children in Sydney Inner West.',
+            'Specialized autism therapy, ESDM-informed support, SOS feeding therapy, parent coaching, and Positive Behaviour Support Practitioner services for all ages and disabilities in Sydney.',
           url: 'https://uniquestars.com.au/services',
-          image: '/og-services.jpg'
+          image: '/web-app-manifest-512x512.png'
         }}
         jsonLd={jsonLd}
         faviconHref="/favicon.ico"
@@ -273,6 +337,7 @@ Thank you,
 
       <Navbar />
 
+      <main>
       <section
         className="relative overflow-hidden"
         style={{
@@ -348,8 +413,7 @@ Thank you,
             </span>
           </h1>
           <p className="text-xl text-[#0A2A66] max-w-3xl mx-auto leading-relaxed">
-            Evidence-based early intervention programs and feeding therapy designed to help your child reach their full potential
-            through play-based learning in Sydney Inner West.
+            Evidence-based early intervention programs, feeding therapy, and Positive Behaviour Support Practitioner services designed to support children and individuals of all ages and disabilities across Sydney Inner West and beyond.
           </p>
         </div>
       </section>
@@ -368,7 +432,7 @@ Thank you,
         <div className="max-w-[1280px] mx-auto px-6 relative z-10">
           <div className="space-y-20">
             {services.map((service, index) => (
-              <div key={index} className="group">
+              <div key={service.id} id={service.id} className="group scroll-mt-28">
                 <div className={`grid lg:grid-cols-2 gap-12 items-center ${index % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
                   {/* Image Side */}
                   <div className={`relative ${index % 2 === 1 ? 'lg:order-2' : ''}`}>
@@ -393,6 +457,20 @@ Thank you,
                       {service.title}
                     </h2>
 
+                    {'badge' in service && service.badge && (
+                      <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full font-bold text-sm mb-6 border-2"
+                        style={{
+                          color: service.color,
+                          borderColor: service.color,
+                          backgroundColor: `${service.color}14`
+                        }}
+                      >
+                        <i className="ri-group-fill text-lg"></i>
+                        <span>{service.badge}</span>
+                      </div>
+                    )}
+
                     <p className="text-[#0A2A66] text-lg leading-relaxed mb-8">{service.description}</p>
 
                     <div className="space-y-4 mb-8">
@@ -407,7 +485,7 @@ Thank you,
                     </div>
 
                     <a
-                      href={mailtoFor(service.title)}
+                      href={mailtoFor(service.title, 'isAllAges' in service && Boolean(service.isAllAges))}
                       className={`bg-gradient-to-r ${service.gradient} text-white px-10 py-5 rounded-full font-extrabold text-lg hover:scale-105 transition-all inline-flex items-center gap-3 whitespace-nowrap cursor-pointer border-4 border-[#0A2A66]`}
                       style={{ boxShadow: `0 10px 35px ${service.color}60, inset 0 2px 10px rgba(255,255,255,0.3)` }}
                     >
@@ -456,7 +534,11 @@ Thank you,
               'Fussy eating support',
               'Sensory feeding support',
               'Food refusal support',
-              'Mealtime support for families'
+              'Mealtime support for families',
+              'Positive Behaviour Support Practitioner services',
+              'Support for all ages and disabilities',
+              'Functional Behaviour Assessments (FBA)',
+              'Tailored Positive Behaviour Support Plans'
             ].map((item, index) => (
               <div key={index} className="flex items-center gap-4 bg-white p-6 rounded-3xl border-2 border-[#EAF7FF] hover:border-[#33C8FF] transition-all group">
                 <div className="w-10 h-10 flex items-center justify-center rounded-full bg-[#EAF7FF] group-hover:bg-[#33C8FF] transition-colors">
@@ -547,7 +629,7 @@ Thank you,
             className="text-white text-2xl mb-12 max-w-2xl mx-auto"
             style={{ textShadow: '0 2px 10px rgba(0, 0, 0, 0.3)' }}
           >
-            Book a free consultation to discuss which services are right for your child in Sydney
+            Book a free consultation to discuss which services are right for you, your child, or your family in Sydney
           </p>
           <a
             href={mailtoFor()}
@@ -563,8 +645,18 @@ Thank you,
             <i className="ri-mail-fill text-4xl"></i>
             <span>Book Free Consultation</span>
           </a>
+          <p className="mt-6 text-white/95 text-lg">
+            Or call us directly on{' '}
+            <a
+              href="tel:+61493496261"
+              className="font-extrabold text-[#FFC837] hover:underline whitespace-nowrap"
+            >
+              +61 493 496 261
+            </a>
+          </p>
         </div>
       </section>
+      </main>
 
 
       <Footer />

@@ -9,6 +9,7 @@ export default function NotFound() {
       <SEO 
         title="Page Not Found | Unique Stars Sydney"
         description="The page you are looking for does not exist. Return to Unique Stars home for early intervention and autism therapy services."
+        robots="noindex, nofollow"
       />
       <Navbar />
       <Breadcrumbs />

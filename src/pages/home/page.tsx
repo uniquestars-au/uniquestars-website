@@ -274,12 +274,12 @@ export default function Home() {
 
   // --- data arrays ---
   const services = [
-    { icon: 'ri-heart-pulse-fill', color: '#FF4F87', gradient: 'from-[#FF4F87] to-[#FF8A3D]', title: 'Early Intervention', description: 'Evidence-based therapy for children aged 1-8 Years to maximize developmental outcomes.' },
-    { icon: 'ri-star-smile-fill', color: '#FFC837', gradient: 'from-[#FFC837] to-[#FFDD55]', title: 'ESDM Therapy', description: 'Specialized Early Start Denver Model approach combining play and learning.' },
-    { icon: 'ri-chat-smile-3-fill', color: '#33C8FF', gradient: 'from-[#33C8FF] to-[#0480E8]', title: 'Communication Support', description: 'Building language skills through naturalistic play and social interaction strategies.' },
-    { icon: 'ri-emotion-happy-fill', color: '#4AD36D', gradient: 'from-[#4AD36D] to-[#33C8FF]', title: 'Behaviour Support', description: 'Positive behaviour strategies to help children thrive in daily routines and activities.' },
-    { icon: 'ri-gamepad-fill', color: '#FF8A3D', gradient: 'from-[#FF8A3D] to-[#FFC837]', title: 'Play-Based Learning', description: 'Fun, engaging activities that promote learning through natural play experiences.' },
-    { icon: 'ri-run-fill', color: '#0480E8', gradient: 'from-[#0480E8] to-[#33C8FF]', title: 'Motor Skills', description: 'Developing fine and gross motor skills through playful movement activities.' }
+    { slug: 'early-intervention', icon: 'ri-heart-pulse-fill', color: '#FF4F87', gradient: 'from-[#FF4F87] to-[#FF8A3D]', title: 'Early Intervention', description: 'Evidence-based therapy for children aged 1-8 Years to maximize developmental outcomes.' },
+    { slug: 'esdm-therapy', icon: 'ri-star-smile-fill', color: '#FFC837', gradient: 'from-[#FFC837] to-[#FFDD55]', title: 'ESDM Therapy', description: 'Specialized Early Start Denver Model approach combining play and learning.' },
+    { slug: 'communication-support', icon: 'ri-chat-smile-3-fill', color: '#33C8FF', gradient: 'from-[#33C8FF] to-[#0480E8]', title: 'Communication Support', description: 'Building language skills through naturalistic play and social interaction strategies.' },
+    { slug: 'behaviour-support', icon: 'ri-emotion-happy-fill', color: '#4AD36D', gradient: 'from-[#4AD36D] to-[#33C8FF]', title: 'Behaviour Support', description: 'Positive behaviour strategies to help children thrive in daily routines and activities.' },
+    { slug: 'play-based-learning', icon: 'ri-gamepad-fill', color: '#FF8A3D', gradient: 'from-[#FF8A3D] to-[#FFC837]', title: 'Play-Based Learning', description: 'Fun, engaging activities that promote learning through natural play experiences.' },
+    { slug: 'motor-skills-development', icon: 'ri-run-fill', color: '#0480E8', gradient: 'from-[#0480E8] to-[#33C8FF]', title: 'Motor Skills', description: 'Developing fine and gross motor skills through playful movement activities.' }
   ];
 
   const trustReasons = [
@@ -298,11 +298,11 @@ export default function Home() {
   ];
 
   const faqs = [
-    { question: 'What age group do you work with?', answer: 'We work with children from 12 months to 8 years, with a strong focus on the early years, as this period is the most critical and responsive for learning, development, and the effectiveness of the ESDM approach. Early intervention during this golden window helps children build foundational communication, social, and play skills that support long-term progress.' },
+    { question: 'What age group do you work with?', answer: 'Our Early Intervention and ESDM therapy programs support children from 12 months to 8 years during the critical early learning window, while our Positive Behaviour Support Practitioner service supports individuals of any age across all disabilities.' },
     { question: 'What is the Early Start Denver Model (ESDM)?', answer: 'ESDM is a research-based early intervention approach for young children with autism. It combines play-based activities with developmental and behavioral strategies to promote learning in natural settings.' },
     { question: 'How long are therapy sessions?', answer: 'Sessions typically run for 1-2 hours, depending on your child\'s needs and attention span. We create a flexible schedule that works best for your family.' },
     { question: 'Do you provide in-home therapy?', answer: 'Yes! We offer both in-home and clinic-based sessions across Sydney to provide the most comfortable and effective environment for your child.' },
-    { question: 'How do I get started?', answer: 'Simply reach out via WhatsApp or phone for a free initial consultation. We\'ll discuss your child\'s needs and create a personalized therapy plan together.' }
+    { question: 'How do I get started?', answer: 'Simply reach out via phone (+61 493 496 261), WhatsApp, or email for a free initial consultation. We\'ll discuss your child\'s needs and create a personalized therapy plan together.' }
   ];
 
   return (
@@ -317,7 +317,7 @@ export default function Home() {
           title: "Unique Stars Early Intervention Therapy | ESDM, Autism & Feeding Therapy Sydney",
           description: "Play-based early intervention, ESDM-informed autism support, parent coaching, and feeding therapy for children in Sydney and Inner West.",
           url: "https://uniquestars.com.au/",
-          image: "/og-home.jpg"
+          image: "/web-app-manifest-512x512.png"
         }}
         themeColor="#EAF7FF"
         faviconHref="/favicon.ico"
@@ -353,9 +353,9 @@ export default function Home() {
               '@id': 'https://uniquestars.com.au/#organization',
               'name': 'Unique Stars',
               'url': 'https://uniquestars.com.au/',
-              'logo': 'https://uniquestars.com.au/favicon.ico',
-              'image': 'https://uniquestars.com.au/og-home.jpg',
-              'description': 'Specialized early intervention therapy for young children with autism in Sydney. Certified ESDM and SOS Feeding therapy provider.',
+              'logo': 'https://uniquestars.com.au/web-app-manifest-512x512.png',
+              'image': 'https://uniquestars.com.au/web-app-manifest-512x512.png',
+              'description': 'Specialized early intervention therapy for young children with autism, SOS Feeding therapy, and Positive Behaviour Support Practitioner services for all ages and disabilities in Sydney.',
               'address': {
                 '@type': 'PostalAddress',
                 'streetAddress': 'Sydney Area',
@@ -369,7 +369,7 @@ export default function Home() {
                 'latitude': '-33.8688',
                 'longitude': '151.2093'
               },
-              'telephone': '+61412345678',
+              'telephone': '+61 493 496 261',
               'priceRange': '$$',
               'aggregateRating': {
                 '@type': 'AggregateRating',
@@ -378,7 +378,7 @@ export default function Home() {
               },
               'contactPoint': {
                 '@type': 'ContactPoint',
-                'telephone': '+61412345678',
+                'telephone': '+61 493 496 261',
                 'contactType': 'customer service',
                 'areaServed': 'AU',
                 'availableLanguage': 'English'
@@ -397,6 +397,18 @@ export default function Home() {
                   'closes': '14:00'
                 }
               ]
+            },
+            {
+              '@type': 'FAQPage',
+              '@id': 'https://uniquestars.com.au/#faq',
+              'mainEntity': faqs.map((faq) => ({
+                '@type': 'Question',
+                'name': faq.question,
+                'acceptedAnswer': {
+                  '@type': 'Answer',
+                  'text': faq.answer
+                }
+              }))
             }
           ]
         }}
@@ -1094,7 +1106,7 @@ export default function Home() {
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
               {services.map((service, index) => (
-                <div key={index} className="group relative">
+                <Link key={index} to={`/services#${service.slug}`} className="group relative block">
                   {/* Corner Stars (kept hover reveal behavior) */}
                   <div
                     className="absolute -top-2 -right-2 w-6 h-6 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
@@ -1138,7 +1150,7 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
 

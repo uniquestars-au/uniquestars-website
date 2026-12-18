@@ -331,7 +331,8 @@ export default function About() {
               '@id': 'https://uniquestars.com.au/#organization',
               'name': 'Unique Stars',
               'url': 'https://uniquestars.com.au/',
-              'logo': 'https://uniquestars.com.au/favicon.ico'
+              'logo': 'https://uniquestars.com.au/favicon.ico',
+              'telephone': '+61 493 496 261'
             },
             {
               "@type": "BreadcrumbList",
@@ -356,6 +357,7 @@ export default function About() {
 
       <Navbar />
       
+      <main>
       {/* Premium Hero Section */}
       <section
         className="relative overflow-hidden"
@@ -786,6 +788,7 @@ export default function About() {
           </a>
         </div>
       </section>
+      </main>
 
 
       <Footer />

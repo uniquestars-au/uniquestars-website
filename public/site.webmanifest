@@ -1,7 +1,9 @@
 {
-  "name": "Unique Stars Early Intervention Therapy",
+  "id": "/",
+  "name": "Unique Stars Early Intervention & Behaviour Support",
   "short_name": "Unique Stars",
-  "description": "Play-based early intervention, ESDM-informed autism support, and feeding therapy for children in Sydney.",
+  "description": "Play-based early intervention, ESDM-informed autism support, SOS feeding therapy for children, and Positive Behaviour Support Practitioner services for all ages and disabilities in Sydney.",
+  "lang": "en-AU",
   "icons": [
     {
       "src": "/favicon.ico",
@@ -12,10 +14,23 @@
       "src": "/apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png"
+    },
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ],
   "theme_color": "#EAF7FF",
   "background_color": "#ffffff",
   "display": "standalone",
+  "scope": "/",
   "start_url": "/"
 }

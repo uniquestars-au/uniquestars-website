@@ -45,6 +45,15 @@ Thank you,
       ),
     },
     {
+      icon: 'ri-phone-fill',
+      color: '#8B5CF6',
+      gradient: 'from-[#8B5CF6] to-[#A78BFA]',
+      title: 'Call Us',
+      info: '+61 493 496 261',
+      description: 'Speak with us directly',
+      link: 'tel:+61493496261',
+    },
+    {
       icon: 'ri-instagram-fill',
       color: '#4AD36D',
       gradient: 'from-[#4AD36D] to-[#33C8FF]',
@@ -105,7 +114,7 @@ Thank you,
           description:
             "Ready to start your child's therapy journey? Contact Unique Stars today to book a free consultation for early intervention or feeding therapy in Sydney.",
           url: 'https://uniquestars.com.au/contact',
-          image: '/og-contact.jpg',
+          image: '/web-app-manifest-512x512.png',
         }}
         faviconHref="/favicon.ico"
         jsonLd={{
@@ -124,7 +133,7 @@ Thank you,
               "name": "Unique Stars",
               "url": "https://uniquestars.com.au/",
               "logo": "https://uniquestars.com.au/favicon.ico",
-              "telephone": "+61412345678",
+              "telephone": "+61 493 496 261",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Sydney",
@@ -155,6 +164,7 @@ Thank you,
 
       <Navbar />
 
+      <main>
       {/* HERO */}
       <section
         className="relative overflow-hidden"
@@ -625,8 +635,19 @@ Thank you,
             <i className="ri-mail-fill text-4xl"></i>
             <span className="contact-cta-text">Book Free Consultation</span>
           </a>
+
+          <p className="mt-6 text-white/95 text-lg">
+            Or call us directly on{' '}
+            <a
+              href="tel:+61493496261"
+              className="font-extrabold text-[#FFC837] hover:underline whitespace-nowrap"
+            >
+              +61 493 496 261
+            </a>
+          </p>
         </div>
       </section>
+      </main>
 
       <Footer />
 
@@ -703,8 +724,8 @@ Thank you,
         }
 
         @media (min-width:1025px) {
-          .contact-card-container { flex-wrap:nowrap; }
-          .contact-card-wrapper { flex:0 0 calc((100% - 84px) / 4); max-width:calc((100% - 84px) / 4); }
+          .contact-card-container { flex-wrap:wrap; gap:28px; }
+          .contact-card-wrapper { flex:0 0 calc((100% - 56px) / 3); max-width:calc((100% - 56px) / 3); }
         }
 
         @media (max-width:768px) {

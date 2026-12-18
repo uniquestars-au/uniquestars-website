@@ -1,0 +1,28 @@
+# Unique Stars
+
+> Unique Stars provides play-based Early Intervention, certified Early Start Denver Model (ESDM) autism therapy, and SOS Feeding Therapy for children (12 months to 8 years), alongside Positive Behaviour Support Practitioner services for individuals of any age and all disabilities across Sydney, Australia.
+
+## Quick Facts
+
+- **Organisation**: Unique Stars
+- **Founder & Lead Therapist**: Sanaz Montazer (Master of Special and Inclusive Education, University of Sydney; Master of Linguistics; ESDM Certified Therapist; 5+ years experience)
+- **Phone**: +61 493 496 261
+- **Email**: admin@uniquestars.com.au
+- **Location**: Sydney, NSW, Australia (In-home & clinic-based sessions across Inner West Sydney, Sydney CBD, Balmain, Haberfield, Five Dock, Leichhardt, Hills Area, and Western Sydney)
+- **Office Hours**: Monday–Friday 9:00 AM–6:00 PM; Saturday 9:00 AM–2:00 PM; Sunday Closed
+- **Funding**: NDIS funding accepted
+- **Website**: https://uniquestars.com.au/
+
+## Core Pages
+
+- [Home](https://uniquestars.com.au/): Overview of Unique Stars, ESDM approach, key outcomes, client testimonials, and booking information.
+- [Services](https://uniquestars.com.au/services): Detailed overview of all 10 therapy and support services, including Early Intervention, ESDM Therapy, Communication Support, Behaviour Support, Play-Based Learning, Motor Skills Development, Parent Coaching, SOS Feeding Therapy, Behavioral Therapy, and Positive Behaviour Support Practitioner (any age & all disabilities).
+- [Therapy Approach](https://uniquestars.com.au/therapy-approach): Explanation of the Early Start Denver Model (ESDM), naturalistic play-based strategies, and session flow.
+- [About Us](https://uniquestars.com.au/about): Story, mission, vision, values, and background of founder Sanaz Montazer.
+- [Testimonials](https://uniquestars.com.au/testimonials): Parent reviews, community trust, and client impact stories.
+- [FAQ](https://uniquestars.com.au/faq): Answers to common questions about ESDM, Positive Behaviour Support, SOS Feeding Therapy, NDIS funding, and booking consultations.
+- [Contact](https://uniquestars.com.au/contact): Phone (+61 493 496 261), email (admin@uniquestars.com.au), office hours, service areas, and location map.
+
+## Extended Context
+
+- [Full Practice & Service Guide](https://uniquestars.com.au/llms-full.txt): Complete plain-Markdown reference covering every service, eligibility criteria, methodologies, FAQs, and contact details.

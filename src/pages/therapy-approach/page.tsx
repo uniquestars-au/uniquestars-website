@@ -157,7 +157,7 @@ Thank you,
           description:
             'Learn about the Early Start Denver Model (ESDM) and our play-based therapy approach for autism and developmental delays in Sydney Inner West.',
           url: 'https://uniquestars.com.au/therapy-approach',
-          image: '/og-therapy-approach.jpg'
+          image: '/web-app-manifest-512x512.png'
         }}
         // include structured data for the ESDM method and therapy approach
         jsonLd={{
@@ -168,7 +168,7 @@ Thank you,
               name: 'Early Start Denver Model (ESDM)',
               description:
                 'ESDM is a play-based, evidence-based early intervention for toddlers with autism.',
-              provider: { '@type': 'LocalBusiness', name: 'Unique Stars' }
+              provider: { '@type': 'LocalBusiness', name: 'Unique Stars', telephone: '+61 493 496 261' }
             },
             {
               '@type': 'Article',
@@ -201,6 +201,7 @@ Thank you,
 
       <Navbar />
 
+      <main>
       {/* Premium Hero Section */}
       <section
         className="relative overflow-hidden"
@@ -719,6 +720,7 @@ Thank you,
           </a>
         </div>
       </section>
+      </main>
 
       <Footer />
 

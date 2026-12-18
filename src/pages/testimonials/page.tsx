@@ -170,7 +170,7 @@ Thank you,
           description:
             'Read success stories from Sydney families who have experienced the transformative power of our play-based early intervention and feeding therapy.',
           url: 'https://uniquestars.com.au/testimonials',
-          image: '/og-testimonials.jpg',
+          image: '/web-app-manifest-512x512.png',
         }}
         jsonLd={{
           '@context': 'https://schema.org',
@@ -181,6 +181,7 @@ Thank you,
               "name": "Unique Stars",
               "url": "https://uniquestars.com.au",
               "image": "https://uniquestars.com.au/favicon.ico",
+              "telephone": "+61 493 496 261",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Sydney",
@@ -222,6 +223,7 @@ Thank you,
 
       <Navbar />
       
+      <main>
       {/* Premium Hero Section */}
       <section
         className="relative overflow-hidden"
@@ -624,6 +626,7 @@ Thank you,
           </a>
         </div>
       </section>
+      </main>
 
       <Footer />
 

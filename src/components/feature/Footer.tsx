@@ -166,11 +166,31 @@ export default function Footer() {
               Our Services
             </h3>
             <ul className="space-y-2">
-              <li className="text-[#0A2A66] text-sm">Early Intervention</li>
-              <li className="text-[#0A2A66] text-sm">ESDM Therapy</li>
-              <li className="text-[#0A2A66] text-sm">Communication Support</li>
-              <li className="text-[#0A2A66] text-sm">Behaviour Support</li>
-              <li className="text-[#0A2A66] text-sm">Play-Based Learning</li>
+              <li>
+                <Link to="/services#early-intervention" className="text-[#0A2A66] text-sm hover:text-[#33C8FF] transition-colors">
+                  Early Intervention
+                </Link>
+              </li>
+              <li>
+                <Link to="/services#esdm-therapy" className="text-[#0A2A66] text-sm hover:text-[#33C8FF] transition-colors">
+                  ESDM Therapy
+                </Link>
+              </li>
+              <li>
+                <Link to="/services#communication-support" className="text-[#0A2A66] text-sm hover:text-[#33C8FF] transition-colors">
+                  Communication Support
+                </Link>
+              </li>
+              <li>
+                <Link to="/services#sos-feeding-therapy" className="text-[#0A2A66] text-sm hover:text-[#33C8FF] transition-colors">
+                  SOS Feeding Therapy
+                </Link>
+              </li>
+              <li>
+                <Link to="/services#positive-behaviour-support-practitioner" className="text-[#0A2A66] text-sm hover:text-[#33C8FF] transition-colors">
+                  Positive Behaviour Support
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -209,6 +229,15 @@ export default function Footer() {
               <li className="flex items-start gap-2 text-[#0A2A66] text-sm">
                 <i className="ri-map-pin-fill text-[#FF4F87] mt-0.5" />
                 <span>Sydney, NSW, Australia</span>
+              </li>
+              <li className="flex items-center gap-2 text-[#0A2A66] text-sm">
+                <i className="ri-phone-fill text-[#4AD36D]" />
+                <a
+                  href="tel:+61493496261"
+                  className="hover:text-[#33C8FF] transition-colors"
+                >
+                  +61 493 496 261
+                </a>
               </li>
               <li className="flex items-center gap-2 text-[#0A2A66] text-sm">
                 <i className="ri-mail-fill text-[#FF8A3D]" />

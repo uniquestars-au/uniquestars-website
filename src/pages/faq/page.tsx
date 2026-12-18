@@ -63,7 +63,7 @@ export default function FAQ() {
         {
           question: 'How do I book a consultation?',
           answer:
-            'You can book a consultation by emailing us. We’ll schedule a free initial consultation to discuss your child’s needs, answer your questions, and explain how our ESDM therapy can support their development.'
+            'You can book a consultation by calling us on +61 493 496 261 or emailing us at admin@uniquestars.com.au. We’ll schedule a free initial consultation to discuss your child’s needs, answer your questions, and explain how our therapy services can support their development.'
         },
         {
           question: 'What happens during the first session?',
@@ -106,6 +106,22 @@ export default function FAQ() {
           question: "What if my child isn't making progress?",
           answer:
             "If progress plateaus, we'll reassess and adjust the therapy approach. This might include changing strategies, modifying goals, or increasing session intensity. We're committed to finding what works best for your child."
+        }
+      ]
+    },
+    {
+      category: 'Positive Behaviour Support & Feeding Therapy',
+      color: '#0480E8',
+      questions: [
+        {
+          question: 'Who is Positive Behaviour Support Practitioner support for?',
+          answer:
+            'Our Positive Behaviour Support Practitioner service supports individuals of any age (children, adolescents, and adults) across all disabilities. We work collaboratively with participants, families, carers, and support teams to create tailored, evidence-based Positive Behaviour Support Plans.'
+        },
+        {
+          question: 'How does SOS Feeding Therapy help children with picky or fussy eating?',
+          answer:
+            'SOS Feeding Therapy uses a child-led, gentle, relationship-based approach to gradually build comfort with new foods without pressure, supporting sensory regulation, oral-motor skills, and calmer mealtimes.'
         }
       ]
     },
@@ -174,16 +190,16 @@ export default function FAQ() {
     <div className="min-h-screen bg-white">
       {/* ----- SEO: page-specific meta ----- */}
       <SEO
-        title="Autism Therapy FAQ Sydney | Early Intervention & Feeding Therapy"
-        description="Find answers to common questions about early intervention, ESDM therapy, feeding support, and how to start your child&apos;s developmental journey in Sydney."
-        keywords="autism therapy FAQ Sydney, early intervention questions, ESDM therapy cost Sydney, NDIS autism support Sydney, feeding therapy FAQ children"
+        title="Autism, Positive Behaviour Support & Feeding FAQ Sydney | Unique Stars"
+        description="Find answers to common questions about early intervention, ESDM therapy, Positive Behaviour Support for all ages and disabilities, SOS feeding support, and NDIS funding in Sydney."
+        keywords="autism therapy FAQ Sydney, early intervention questions, ESDM therapy cost Sydney, NDIS autism support Sydney, feeding therapy FAQ children, Positive Behaviour Support FAQ Sydney"
         canonical="https://uniquestars.com.au/faq"
         openGraph={{
-          title: 'Autism Therapy FAQ Sydney | Early Intervention & Feeding Therapy',
+          title: 'Autism, Positive Behaviour Support & Feeding FAQ Sydney | Unique Stars',
           description:
-            "Find answers to common questions about early intervention, ESDM therapy, feeding support, and how to start your child's developmental journey in Sydney.",
+            "Find answers to common questions about early intervention, ESDM therapy, Positive Behaviour Support for all ages and disabilities, SOS feeding support, and NDIS funding in Sydney.",
           url: 'https://uniquestars.com.au/faq',
-          image: '/og-faq.jpg'
+          image: '/web-app-manifest-512x512.png'
         }}
         jsonLd={{
           "@context": "https://schema.org",
@@ -194,6 +210,7 @@ export default function FAQ() {
 
       <Navbar />
 
+      <main>
       {/* Premium Hero Section */}
       <section
         className="relative overflow-hidden"
@@ -490,6 +507,7 @@ export default function FAQ() {
           </a>
         </div>
       </section>
+      </main>
 
       <Footer />
 
